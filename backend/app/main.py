@@ -7,7 +7,6 @@ from app.routers.admin import router as admin_router
 from app.routers.auth import router as auth_router
 from app.routers.students import router as students_router
 from app.seed import create_search_index, ensure_extensions, seed_if_empty
-
 settings = get_settings()
 app = FastAPI(title="PagaTiempo", version="1.0.0")
 app.add_middleware(
