@@ -25,5 +25,3 @@ build/
 Thumbs.db
 .idea/
 config.bat
-.env
-.env.*

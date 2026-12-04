@@ -11,6 +11,8 @@ from app.routers.auth import router as auth_router
 from app.routers.students import router as students_router
 from app.security import has_valid_csrf_header, requires_csrf_header
 from app.seed import (
+import utils.transport
+import utils.session
     create_search_index,
     ensure_extensions,
     ensure_rate_limit_table,
